@@ -1,0 +1,13 @@
+{
+  "records": 15000,
+  "random_seed": 42,
+  "output_dir": "output",
+  "input_csv": "",
+  "alpha": 0.05,
+  "minimum_group_size": 2,
+  "scatter_x": "discount_pct",
+  "scatter_y": "units_sold",
+  "boxplot_column": "price",
+  "group_column": "category",
+  "anova_column": "price"
+}
